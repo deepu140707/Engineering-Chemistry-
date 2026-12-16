@@ -97,10 +97,6 @@ int main() {
     else
         cout << "Classification: Representative element\n";
 
-    cout << "\nNote: This version is designed for the first 36 elements and includes "
-         << "the common Cr and Cu configuration exceptions. It does not cover "
-         << "all known exceptions among heavier elements.\n";
-
     cout << "\nFIRST 20 ELEMENTS - QUICK DATABASE\n";
     cout << "No.  Symbol\n";
     for (int i = 1; i <= 20; i++)
